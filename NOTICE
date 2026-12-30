@@ -1,0 +1,14 @@
+rtl-433-iotdb-connector
+
+This product is distributed under the Apache License, Version 2.0.
+
+This repository is an independent community integration for Apache IoTDB. It is
+not an official Apache Software Foundation, Timecho, or rtl_433 project, and it
+is not affiliated with or endorsed by them.
+
+The relay uses the Apache IoTDB Python client (apache-iotdb), which is
+distributed under the Apache License, Version 2.0. It reads JSON output from
+rtl_433; no rtl_433 code is included in this repository.
+
+Apache, Apache IoTDB, and the Apache feather are trademarks of the Apache
+Software Foundation. Other names may be trademarks of their respective owners.
